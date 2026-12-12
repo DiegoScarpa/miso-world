@@ -1,6 +1,23 @@
 {
-  "beliefs": [],
+  "beliefs": [
+    {
+      "text": "Things that roll under the couch are hard to get back.",
+      "confidence": 0.7
+    },
+    {
+      "text": "The bowl gets filled around 7 in the morning, 1 in the afternoon and 7 in the evening.",
+      "confidence": 0.6
+    }
+  ],
   "shortTerm": [
+    {
+      "at": "2026-12-12T18:03:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-12T15:13:12.430Z",
+      "text": "The ball rolled under the couch."
+    },
     {
       "at": "2026-12-12T08:05:42.430Z",
       "text": "First game with the yarn ball here."
@@ -12,6 +29,14 @@
   ],
   "longTerm": [
     {
+      "at": "2026-12-12T18:03:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-12T15:13:12.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
       "at": "2026-12-12T08:05:42.430Z",
       "text": "First game with the yarn ball here."
     },
@@ -21,14 +46,14 @@
     }
   ],
   "counts": {
-    "meals": 0,
-    "naps": 1,
+    "meals": 8,
+    "naps": 10,
     "birds": 0,
-    "plays": 1,
+    "plays": 11,
     "emptyBowl": 0,
-    "fills": 0
+    "fills": 2
   },
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-12T08:10:35.918Z"
+  "updatedAt": "2026-12-12T23:24:21.530Z"
 }
