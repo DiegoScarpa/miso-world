@@ -14,7 +14,7 @@
   ],
   "counts": {
     "meals": 0,
-    "naps": 0,
+    "naps": 1,
     "birds": 0,
     "plays": 0,
     "emptyBowl": 0,
@@ -22,5 +22,5 @@
   },
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-12T07:44:12.430Z"
+  "updatedAt": "2026-12-12T07:46:30.097Z"
 }

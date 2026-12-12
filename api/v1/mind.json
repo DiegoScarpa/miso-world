@@ -1,6 +1,18 @@
 {
-  "loudestThoughts": [],
-  "recentThoughts": [],
+  "loudestThoughts": [
+    {
+      "at": "2026-12-12T07:45:12.430Z",
+      "text": "My bed. My rules.",
+      "loudness": 0.4
+    }
+  ],
+  "recentThoughts": [
+    {
+      "at": "2026-12-12T07:45:12.430Z",
+      "text": "My bed. My rules.",
+      "loudness": 0.4
+    }
+  ],
   "promises": [],
   "values": [
     "A full bowl is a basic right.",
@@ -10,5 +22,5 @@
   ],
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-12T07:44:12.430Z"
+  "updatedAt": "2026-12-12T07:46:30.097Z"
 }

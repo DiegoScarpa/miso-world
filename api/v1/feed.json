@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "at": "2026-12-12T07:45:12.430Z",
+      "kind": "move",
+      "text": "Miso curled up in the blue bed for a nap."
+    },
+    {
+      "at": "2026-12-12T07:44:42.430Z",
+      "kind": "world",
+      "text": "A new day began. It is raining outside."
+    },
+    {
       "at": "2026-12-12T07:44:12.430Z",
       "kind": "world",
       "text": "Miso moved into a new world and sniffed every corner."
@@ -8,5 +18,5 @@
   ],
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-12T07:44:12.430Z"
+  "updatedAt": "2026-12-12T07:46:30.097Z"
 }
