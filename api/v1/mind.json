@@ -1,12 +1,22 @@
 {
   "loudestThoughts": [
     {
+      "at": "2026-12-12T08:05:42.430Z",
+      "text": "The ball fears me.",
+      "loudness": 0.7
+    },
+    {
       "at": "2026-12-12T07:45:12.430Z",
       "text": "My bed. My rules.",
       "loudness": 0.4
     }
   ],
   "recentThoughts": [
+    {
+      "at": "2026-12-12T08:05:42.430Z",
+      "text": "The ball fears me.",
+      "loudness": 0.7
+    },
     {
       "at": "2026-12-12T07:45:12.430Z",
       "text": "My bed. My rules.",
@@ -22,5 +32,5 @@
   ],
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-12T07:46:30.097Z"
+  "updatedAt": "2026-12-12T08:10:35.918Z"
 }

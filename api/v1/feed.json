@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "at": "2026-12-12T08:05:42.430Z",
+      "kind": "move",
+      "text": "Miso pounced on the yarn ball and batted it around."
+    },
+    {
+      "at": "2026-12-12T08:05:42.430Z",
+      "kind": "move",
+      "text": "Miso woke up and did a big stretch."
+    },
+    {
       "at": "2026-12-12T07:45:12.430Z",
       "kind": "move",
       "text": "Miso curled up in the blue bed for a nap."
@@ -18,5 +28,5 @@
   ],
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-12T07:46:30.097Z"
+  "updatedAt": "2026-12-12T08:10:35.918Z"
 }
