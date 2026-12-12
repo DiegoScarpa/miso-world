@@ -1,0 +1,26 @@
+{
+  "beliefs": [],
+  "shortTerm": [
+    {
+      "at": "2026-12-12T07:44:12.430Z",
+      "text": "Moved into this room."
+    }
+  ],
+  "longTerm": [
+    {
+      "at": "2026-12-12T07:44:12.430Z",
+      "text": "Moved into this room."
+    }
+  ],
+  "counts": {
+    "meals": 0,
+    "naps": 0,
+    "birds": 0,
+    "plays": 0,
+    "emptyBowl": 0,
+    "fills": 0
+  },
+  "source": "miso-world",
+  "credit": "Miso, from miso-world",
+  "updatedAt": "2026-12-12T07:44:12.430Z"
+}

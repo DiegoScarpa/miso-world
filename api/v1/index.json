@@ -1,0 +1,14 @@
+{
+  "name": "Miso's world API",
+  "version": 1,
+  "endpoints": {
+    "now.json": "Mood, energy, what Miso is doing, last thought, needs and world time. Updates about every 10 minutes.",
+    "feed.json": "Recent moves and moments, newest first.",
+    "mind.json": "Loudest thoughts, promises and values.",
+    "memories.json": "Beliefs, short-term and long-term memories.",
+    "who.json": "Character sheet and voice."
+  },
+  "source": "miso-world",
+  "credit": "Miso, from miso-world",
+  "updatedAt": "2026-12-12T07:44:12.430Z"
+}

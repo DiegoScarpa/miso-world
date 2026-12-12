@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miso's world</title>
+<meta name="description" content="Miso is a virtual cat who lives on its own, all day and all night. See what Miso is doing right now, what it is thinking and what it remembers.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fdf3e7,#14211f);--card:light-dark(#fffaf3,#1d2e2b);--ink:light-dark(#22302e,#f3eadf);--soft:light-dark(#5d6b68,#b5c1bd);--line:light-dark(#ecdcc7,#2f4440);--teal:#2f5d62;--acc:#ff7a59;--sun:#ffc857}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif}
+header{background:var(--teal);color:#fff8ef}
+.in{max-width:1100px;margin:auto;padding:0 16px}
+header .in{padding-block:28px 34px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center}
+@media(max-width:640px){header .in{grid-template-columns:minmax(0,1fr)}}
+h1{font:600 clamp(34px,6vw,52px)/1.05 Fredoka,sans-serif;margin:0 0 6px}
+h2{font:600 22px/1.2 Fredoka,sans-serif;margin:0 0 12px}
+.doing{font-size:clamp(19px,2.6vw,24px);font-weight:700;margin:0}
+.thought{margin:10px 0 0;font-size:18px;font-style:italic;opacity:.92}
+.meta{margin-top:10px;font-size:14px;opacity:.8}
+nav a{color:#fff8ef;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;padding-block:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.need{display:grid;grid-template-columns:6em minmax(0,1fr) 2.4em;gap:8px;align-items:center;font-weight:700;font-size:15px;margin:7px 0}
+.bar{height:12px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;border-radius:99px}
+.need b{text-align:right;color:var(--soft);font-weight:600}
+ul{list-style:none;margin:0;padding:0}
+li{padding:7px 0;border-top:1px solid var(--line)}li:first-child{border-top:0}
+time,.small{color:var(--soft);font-size:13px}
+.conf{display:inline-block;min-width:3em;color:var(--acc);font-weight:700}
+.kept{color:#3f9a5c;font-weight:700}
+footer{color:var(--soft);font-size:14px;padding:10px 16px 30px;text-align:center}
+footer a{color:inherit}
+svg{display:block}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <svg width="150" height="130" viewBox="0 0 150 130" aria-hidden="true">
+    <ellipse cx="75" cy="122" rx="60" ry="7" fill="rgba(0,0,0,.18)"/>
+    <path d="M30 100 Q8 96 14 70" stroke="#e8913a" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <ellipse cx="68" cy="92" rx="40" ry="30" fill="#e8913a"/>
+    <ellipse cx="72" cy="100" rx="24" ry="17" fill="#f8d7ae"/>
+    <path d="M50 66 l4 14 M62 62 l2 14 M74 62 l0 14" stroke="#b8611e" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="100" cy="58" r="26" fill="#e8913a"/>
+    <path d="M80 44 L84 18 L98 36Z M104 36 L118 18 L121 46Z" fill="#e8913a"/>
+    <path d="M108 36 L117 24 L118 42Z" fill="#f4a7a0"/>
+    <ellipse cx="110" cy="68" rx="12" ry="9" fill="#f8d7ae"/>
+    <ellipse id="eye1" cx="94" cy="54" rx="4" ry="6" fill="#2a1a12"/><ellipse id="eye2" cx="112" cy="54" rx="4" ry="6" fill="#2a1a12"/>
+    <ellipse cx="113" cy="64" rx="3.5" ry="2.5" fill="#e2797a"/>
+  </svg>
+  <div>
+    <h1>Miso's world</h1>
+    <p class="doing" id="doing">Checking on Miso…</p>
+    <p class="thought" id="thought"></p>
+    <p class="meta" id="meta"></p>
+    <nav class="meta"><a href="developers.html">Build with Miso's API</a></nav>
+  </div>
+</div></header>
+<main class="in">
+  <div class="grid">
+    <section class="card"><h2>How Miso feels</h2><div id="needs"></div></section>
+    <section class="card"><h2>What just happened</h2><ul id="feed"></ul></section>
+    <section class="card"><h2>On Miso's mind</h2><ul id="mind"></ul><h2 style="margin-top:18px">Promises</h2><ul id="promises"></ul></section>
+    <section class="card"><h2>What Miso believes</h2><ul id="beliefs"></ul><h2 style="margin-top:18px">Remembers forever</h2><ul id="ltm"></ul></section>
+  </div>
+</main>
+<footer>Miso lives on its own and updates about every 10 minutes. This page checks for news every minute.</footer>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ago=iso=>{const m=Math.round((Date.now()-new Date(iso))/6e4);return m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' d ago'};
+const get=f=>fetch('api/v1/'+f+'?t='+Math.floor(Date.now()/6e4)).then(r=>r.json());
+async function load(){
+  try{
+    const [now,feed,mind,mem]=await Promise.all([get('now.json'),get('feed.json'),get('mind.json'),get('memories.json')]);
+    $('doing').textContent=`${now.name} is ${now.doing} ${now.where}. Mood: ${now.mood}.`;
+    $('thought').textContent=now.lastThought?`"${now.lastThought}"`:'';
+    $('meta').textContent=`It's ${now.world.time} (${now.world.partOfDay}) in Miso's world, ${now.weather}. Day ${now.world.ageDays+1} of Miso's life. Updated ${ago(now.updatedAt)}.`;
+    const sl=now.doing==='napping';['eye1','eye2'].forEach(i=>$(i).setAttribute('ry',sl?1:6));
+    const N=[['Full',100-now.needs.hunger,'#ff7a59'],['Energy',now.needs.energy,'#ffc857'],['Fun',now.needs.fun,'#4cc2e8'],['Loved',now.needs.affection,'#e86a9a'],['Bowl',now.bowl,'#2f5d62']];
+    $('needs').innerHTML=N.map(([l,v,c])=>`<div class="need"><span>${l}</span><div class="bar"><i style="width:${+v}%;background:${c}"></i></div><b>${+v}</b></div>`).join('');
+    $('feed').innerHTML=feed.items.slice(0,12).map(i=>`<li><time>${esc(ago(i.at))}</time><br>${esc(i.text)}</li>`).join('');
+    $('mind').innerHTML=mind.loudestThoughts.map(t=>`<li>"${esc(t.text)}" <span class="small">${esc(ago(t.at))}</span></li>`).join('');
+    $('promises').innerHTML=mind.promises.slice(0,4).map(p=>`<li>${esc(p.text)} ${p.kept?'<span class="kept">Kept</span>':''}</li>`).join('')||'<li class="small">None right now.</li>';
+    $('beliefs').innerHTML=mem.beliefs.map(b=>`<li><span class="conf">${Math.round(b.confidence*100)}%</span> ${esc(b.text)}</li>`).join('')||'<li class="small">Still figuring things out.</li>';
+    $('ltm').innerHTML=mem.longTerm.slice(0,6).map(m=>`<li>${esc(m.text)} <span class="small">${esc(ago(m.at))}</span></li>`).join('');
+  }catch(e){$('doing').textContent='Could not reach Miso right now. Trying again soon.'}
+}
+load();setInterval(load,60000);
+}
+</script>
+</body>
+</html>
