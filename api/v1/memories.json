@@ -6,7 +6,7 @@
     },
     {
       "text": "The bowl gets filled around 7 in the morning, 1 in the afternoon and 7 in the evening.",
-      "confidence": 0.6
+      "confidence": 0.65
     }
   ],
   "shortTerm": [
@@ -46,14 +46,14 @@
     }
   ],
   "counts": {
-    "meals": 8,
-    "naps": 10,
+    "meals": 13,
+    "naps": 14,
     "birds": 0,
-    "plays": 11,
+    "plays": 16,
     "emptyBowl": 0,
-    "fills": 2
+    "fills": 3
   },
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-12T23:24:21.530Z"
+  "updatedAt": "2026-12-13T10:06:57.230Z"
 }
