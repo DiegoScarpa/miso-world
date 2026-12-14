@@ -6,10 +6,38 @@
     },
     {
       "text": "The bowl gets filled around 7 in the morning, 1 in the afternoon and 7 in the evening.",
-      "confidence": 0.65
+      "confidence": 0.75
+    },
+    {
+      "text": "Birds come to the window most in the morning.",
+      "confidence": 0.46
     }
   ],
   "shortTerm": [
+    {
+      "at": "2026-12-14T01:05:12.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-13T23:19:12.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-13T20:43:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-13T17:55:42.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-13T14:40:42.430Z",
+      "text": "Watched a bird at the window."
+    },
+    {
+      "at": "2026-12-13T14:39:12.430Z",
+      "text": "Saw the first bird at the window."
+    },
     {
       "at": "2026-12-12T18:03:42.430Z",
       "text": "Got the ball back from under the couch."
@@ -29,6 +57,26 @@
   ],
   "longTerm": [
     {
+      "at": "2026-12-14T01:05:12.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-13T23:19:12.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-13T20:43:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-13T17:55:42.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-13T14:39:12.430Z",
+      "text": "Saw the first bird at the window."
+    },
+    {
       "at": "2026-12-12T18:03:42.430Z",
       "text": "Got the ball back from under the couch."
     },
@@ -46,14 +94,14 @@
     }
   ],
   "counts": {
-    "meals": 13,
-    "naps": 14,
-    "birds": 0,
-    "plays": 16,
+    "meals": 22,
+    "naps": 22,
+    "birds": 2,
+    "plays": 27,
     "emptyBowl": 0,
-    "fills": 3
+    "fills": 5
   },
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-13T10:06:57.230Z"
+  "updatedAt": "2026-12-14T01:49:14.646Z"
 }
