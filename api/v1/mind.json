@@ -1,74 +1,80 @@
 {
   "loudestThoughts": [
     {
-      "at": "2026-12-14T01:05:12.430Z",
+      "at": "2026-12-14T16:05:42.430Z",
       "text": "GOT IT. Nobody touch my ball.",
       "loudness": 1
     },
     {
-      "at": "2026-12-13T23:19:12.430Z",
-      "text": "Noooo. It went under the couch.",
-      "loudness": 0.85
-    },
-    {
-      "at": "2026-12-14T01:23:42.430Z",
-      "text": "The ball fears me.",
+      "at": "2026-12-14T16:16:42.430Z",
+      "text": "Gotcha!",
       "loudness": 0.7
     },
     {
-      "at": "2026-12-14T01:05:12.430Z",
+      "at": "2026-12-14T16:11:12.430Z",
       "text": "Again! Again!",
       "loudness": 0.7
     },
     {
-      "at": "2026-12-13T23:19:12.430Z",
+      "at": "2026-12-14T16:05:42.430Z",
       "text": "The ball fears me.",
       "loudness": 0.7
+    },
+    {
+      "at": "2026-12-14T16:04:12.430Z",
+      "text": "It has to be somewhere.",
+      "loudness": 0.6
     }
   ],
   "recentThoughts": [
     {
-      "at": "2026-12-14T01:41:12.430Z",
-      "text": "I am a loaf now.",
-      "loudness": 0.2
+      "at": "2026-12-14T16:21:12.430Z",
+      "text": "My bed. My rules.",
+      "loudness": 0.4
     },
     {
-      "at": "2026-12-14T01:32:42.430Z",
-      "text": "Thinking about nothing. Perfect.",
-      "loudness": 0.2
-    },
-    {
-      "at": "2026-12-14T01:23:42.430Z",
-      "text": "The ball fears me.",
+      "at": "2026-12-14T16:16:42.430Z",
+      "text": "Gotcha!",
       "loudness": 0.7
     },
     {
-      "at": "2026-12-14T01:21:42.430Z",
-      "text": "I was wasting away.",
-      "loudness": 0.6
-    },
-    {
-      "at": "2026-12-14T01:12:12.430Z",
-      "text": "Thinking about nothing. Perfect.",
-      "loudness": 0.2
-    },
-    {
-      "at": "2026-12-14T01:05:12.430Z",
+      "at": "2026-12-14T16:11:12.430Z",
       "text": "Again! Again!",
       "loudness": 0.7
     },
     {
-      "at": "2026-12-14T01:05:12.430Z",
+      "at": "2026-12-14T16:05:42.430Z",
+      "text": "The ball fears me.",
+      "loudness": 0.7
+    },
+    {
+      "at": "2026-12-14T16:05:42.430Z",
       "text": "GOT IT. Nobody touch my ball.",
       "loudness": 1
     },
     {
-      "at": "2026-12-14T01:03:12.430Z",
-      "text": "Ball? Ball? BALL.",
+      "at": "2026-12-14T16:04:12.430Z",
+      "text": "It has to be somewhere.",
+      "loudness": 0.6
+    },
+    {
+      "at": "2026-12-14T15:56:42.430Z",
+      "text": "I remember it rolled under the couch.",
+      "loudness": 0.6
+    },
+    {
+      "at": "2026-12-14T15:50:42.430Z",
+      "text": "It has to be somewhere.",
       "loudness": 0.6
     }
   ],
   "promises": [
+    {
+      "at": "2026-12-14T11:18:42.430Z",
+      "text": "I will get my ball back from under the couch.",
+      "kept": true,
+      "keptAt": "2026-12-14T16:05:42.430Z"
+    },
     {
       "at": "2026-12-13T23:19:12.430Z",
       "text": "I will get my ball back from under the couch.",
@@ -96,5 +102,5 @@
   ],
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-14T01:49:14.646Z"
+  "updatedAt": "2026-12-14T16:25:17.113Z"
 }
