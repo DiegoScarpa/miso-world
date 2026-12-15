@@ -6,7 +6,7 @@
     },
     {
       "text": "The bowl gets filled around 7 in the morning, 1 in the afternoon and 7 in the evening.",
-      "confidence": 0.85
+      "confidence": 0.95
     },
     {
       "text": "Birds come to the window most in the morning.",
@@ -15,55 +15,95 @@
   ],
   "shortTerm": [
     {
+      "at": "2026-12-15T10:01:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-15T05:13:42.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-15T05:13:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-15T02:17:42.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-15T01:50:12.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-14T23:47:12.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-14T23:38:12.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-14T20:47:12.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-14T18:42:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-14T17:03:12.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
       "at": "2026-12-14T16:05:42.430Z",
       "text": "Got the ball back from under the couch."
     },
     {
       "at": "2026-12-14T11:18:42.430Z",
       "text": "The ball rolled under the couch."
-    },
-    {
-      "at": "2026-12-14T01:05:12.430Z",
-      "text": "Got the ball back from under the couch."
-    },
-    {
-      "at": "2026-12-13T23:19:12.430Z",
-      "text": "The ball rolled under the couch."
-    },
-    {
-      "at": "2026-12-13T20:43:42.430Z",
-      "text": "Got the ball back from under the couch."
-    },
-    {
-      "at": "2026-12-13T17:55:42.430Z",
-      "text": "The ball rolled under the couch."
-    },
-    {
-      "at": "2026-12-13T14:40:42.430Z",
-      "text": "Watched a bird at the window."
-    },
-    {
-      "at": "2026-12-13T14:39:12.430Z",
-      "text": "Saw the first bird at the window."
-    },
-    {
-      "at": "2026-12-12T18:03:42.430Z",
-      "text": "Got the ball back from under the couch."
-    },
-    {
-      "at": "2026-12-12T15:13:12.430Z",
-      "text": "The ball rolled under the couch."
-    },
-    {
-      "at": "2026-12-12T08:05:42.430Z",
-      "text": "First game with the yarn ball here."
-    },
-    {
-      "at": "2026-12-12T07:44:12.430Z",
-      "text": "Moved into this room."
     }
   ],
   "longTerm": [
+    {
+      "at": "2026-12-15T10:01:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-15T05:13:42.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-15T05:13:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-15T02:17:42.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-15T01:50:12.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-14T23:47:12.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-14T23:38:12.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-14T20:47:12.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-14T18:42:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-14T17:03:12.430Z",
+      "text": "The ball rolled under the couch."
+    },
     {
       "at": "2026-12-14T16:05:42.430Z",
       "text": "Got the ball back from under the couch."
@@ -110,14 +150,14 @@
     }
   ],
   "counts": {
-    "meals": 28,
-    "naps": 36,
+    "meals": 38,
+    "naps": 48,
     "birds": 2,
-    "plays": 34,
+    "plays": 45,
     "emptyBowl": 0,
-    "fills": 7
+    "fills": 9
   },
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-14T16:25:17.113Z"
+  "updatedAt": "2026-12-15T12:54:19.128Z"
 }
