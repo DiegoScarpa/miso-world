@@ -15,6 +15,22 @@
   ],
   "shortTerm": [
     {
+      "at": "2026-12-16T11:30:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-16T10:42:42.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-16T10:42:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-16T06:51:12.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
       "at": "2026-12-16T01:00:42.430Z",
       "text": "Got the ball back from under the couch."
     },
@@ -45,25 +61,25 @@
     {
       "at": "2026-12-15T02:17:42.430Z",
       "text": "The ball rolled under the couch."
-    },
-    {
-      "at": "2026-12-15T01:50:12.430Z",
-      "text": "Got the ball back from under the couch."
-    },
-    {
-      "at": "2026-12-14T23:47:12.430Z",
-      "text": "The ball rolled under the couch."
-    },
-    {
-      "at": "2026-12-14T23:38:12.430Z",
-      "text": "Got the ball back from under the couch."
-    },
-    {
-      "at": "2026-12-14T20:47:12.430Z",
-      "text": "The ball rolled under the couch."
     }
   ],
   "longTerm": [
+    {
+      "at": "2026-12-16T11:30:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-16T10:42:42.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-16T10:42:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-16T06:51:12.430Z",
+      "text": "The ball rolled under the couch."
+    },
     {
       "at": "2026-12-16T01:00:42.430Z",
       "text": "Got the ball back from under the couch."
@@ -166,14 +182,14 @@
     }
   ],
   "counts": {
-    "meals": 47,
-    "naps": 55,
+    "meals": 52,
+    "naps": 62,
     "birds": 2,
-    "plays": 57,
+    "plays": 63,
     "emptyBowl": 0,
-    "fills": 12
+    "fills": 13
   },
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-16T06:12:50.725Z"
+  "updatedAt": "2026-12-16T17:16:22.172Z"
 }
