@@ -6,7 +6,7 @@
     },
     {
       "text": "The bowl gets filled around 7 in the morning, 1 in the afternoon and 7 in the evening.",
-      "confidence": 0.95
+      "confidence": 0.99
     },
     {
       "text": "Birds come to the window most in the morning.",
@@ -14,6 +14,22 @@
     }
   ],
   "shortTerm": [
+    {
+      "at": "2026-12-16T01:00:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-15T22:13:12.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-15T22:07:12.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-15T18:53:12.430Z",
+      "text": "The ball rolled under the couch."
+    },
     {
       "at": "2026-12-15T10:01:42.430Z",
       "text": "Got the ball back from under the couch."
@@ -45,25 +61,25 @@
     {
       "at": "2026-12-14T20:47:12.430Z",
       "text": "The ball rolled under the couch."
-    },
-    {
-      "at": "2026-12-14T18:42:42.430Z",
-      "text": "Got the ball back from under the couch."
-    },
-    {
-      "at": "2026-12-14T17:03:12.430Z",
-      "text": "The ball rolled under the couch."
-    },
-    {
-      "at": "2026-12-14T16:05:42.430Z",
-      "text": "Got the ball back from under the couch."
-    },
-    {
-      "at": "2026-12-14T11:18:42.430Z",
-      "text": "The ball rolled under the couch."
     }
   ],
   "longTerm": [
+    {
+      "at": "2026-12-16T01:00:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-15T22:13:12.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-15T22:07:12.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-15T18:53:12.430Z",
+      "text": "The ball rolled under the couch."
+    },
     {
       "at": "2026-12-15T10:01:42.430Z",
       "text": "Got the ball back from under the couch."
@@ -150,14 +166,14 @@
     }
   ],
   "counts": {
-    "meals": 38,
-    "naps": 48,
+    "meals": 47,
+    "naps": 55,
     "birds": 2,
-    "plays": 45,
+    "plays": 57,
     "emptyBowl": 0,
-    "fills": 9
+    "fills": 12
   },
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-15T12:54:19.128Z"
+  "updatedAt": "2026-12-16T06:12:50.725Z"
 }
