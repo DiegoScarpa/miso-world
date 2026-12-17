@@ -11,9 +11,21 @@
     {
       "text": "Birds come to the window most in the morning.",
       "confidence": 0.49
+    },
+    {
+      "text": "The sunbeam is warmest in the middle of the day.",
+      "confidence": 0.9
     }
   ],
   "shortTerm": [
+    {
+      "at": "2026-12-17T23:08:42.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-17T21:37:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
     {
       "at": "2026-12-17T19:28:12.430Z",
       "text": "The ball rolled under the couch."
@@ -53,17 +65,17 @@
     {
       "at": "2026-12-15T22:13:12.430Z",
       "text": "The ball rolled under the couch."
-    },
-    {
-      "at": "2026-12-15T22:07:12.430Z",
-      "text": "Got the ball back from under the couch."
-    },
-    {
-      "at": "2026-12-15T18:53:12.430Z",
-      "text": "The ball rolled under the couch."
     }
   ],
   "longTerm": [
+    {
+      "at": "2026-12-17T23:08:42.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-17T21:37:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
     {
       "at": "2026-12-17T19:28:12.430Z",
       "text": "The ball rolled under the couch."
@@ -194,14 +206,14 @@
     }
   ],
   "counts": {
-    "meals": 65,
-    "naps": 74,
+    "meals": 67,
+    "naps": 76,
     "birds": 3,
-    "plays": 78,
+    "plays": 82,
     "emptyBowl": 0,
     "fills": 17
   },
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-17T20:45:27.291Z"
+  "updatedAt": "2026-12-17T23:54:53.531Z"
 }
