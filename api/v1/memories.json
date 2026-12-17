@@ -10,10 +10,14 @@
     },
     {
       "text": "Birds come to the window most in the morning.",
-      "confidence": 0.46
+      "confidence": 0.49
     }
   ],
   "shortTerm": [
+    {
+      "at": "2026-12-17T15:23:42.430Z",
+      "text": "Watched a bird at the window."
+    },
     {
       "at": "2026-12-17T01:58:12.430Z",
       "text": "Got the ball back from under the couch."
@@ -57,10 +61,6 @@
     {
       "at": "2026-12-15T10:01:42.430Z",
       "text": "Got the ball back from under the couch."
-    },
-    {
-      "at": "2026-12-15T05:13:42.430Z",
-      "text": "The ball rolled under the couch."
     }
   ],
   "longTerm": [
@@ -190,14 +190,14 @@
     }
   ],
   "counts": {
-    "meals": 60,
-    "naps": 70,
-    "birds": 2,
-    "plays": 72,
+    "meals": 63,
+    "naps": 73,
+    "birds": 3,
+    "plays": 75,
     "emptyBowl": 0,
-    "fills": 15
+    "fills": 16
   },
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-17T10:14:50.702Z"
+  "updatedAt": "2026-12-17T16:38:04.874Z"
 }
