@@ -1,70 +1,70 @@
 {
   "loudestThoughts": [
     {
-      "at": "2026-12-18T21:20:42.430Z",
-      "text": "GOT IT. Nobody touch my ball.",
-      "loudness": 1
-    },
-    {
-      "at": "2026-12-18T23:38:42.430Z",
+      "at": "2026-12-19T02:26:12.430Z",
       "text": "It is quiet. I wish someone would visit.",
       "loudness": 0.7
     },
     {
-      "at": "2026-12-18T23:26:12.430Z",
+      "at": "2026-12-19T02:19:42.430Z",
+      "text": "The ball fears me.",
+      "loudness": 0.7
+    },
+    {
+      "at": "2026-12-19T02:09:42.430Z",
       "text": "It is quiet. I wish someone would visit.",
       "loudness": 0.7
     },
     {
-      "at": "2026-12-18T23:15:42.430Z",
+      "at": "2026-12-19T01:56:42.430Z",
       "text": "It is quiet. I wish someone would visit.",
       "loudness": 0.7
     },
     {
-      "at": "2026-12-18T23:00:42.430Z",
-      "text": "It is quiet. I wish someone would visit.",
+      "at": "2026-12-19T01:51:42.430Z",
+      "text": "Gotcha!",
       "loudness": 0.7
     }
   ],
   "recentThoughts": [
     {
-      "at": "2026-12-18T23:38:42.430Z",
+      "at": "2026-12-19T02:26:12.430Z",
       "text": "It is quiet. I wish someone would visit.",
       "loudness": 0.7
     },
     {
-      "at": "2026-12-18T23:26:12.430Z",
+      "at": "2026-12-19T02:19:42.430Z",
+      "text": "The ball fears me.",
+      "loudness": 0.7
+    },
+    {
+      "at": "2026-12-19T02:09:42.430Z",
       "text": "It is quiet. I wish someone would visit.",
       "loudness": 0.7
     },
     {
-      "at": "2026-12-18T23:24:12.430Z",
-      "text": "I was wasting away.",
+      "at": "2026-12-19T01:56:42.430Z",
+      "text": "It is quiet. I wish someone would visit.",
+      "loudness": 0.7
+    },
+    {
+      "at": "2026-12-19T01:51:42.430Z",
+      "text": "Gotcha!",
+      "loudness": 0.7
+    },
+    {
+      "at": "2026-12-19T01:39:42.430Z",
+      "text": "It is quiet. I wish someone would visit.",
+      "loudness": 0.7
+    },
+    {
+      "at": "2026-12-19T01:37:12.430Z",
+      "text": "Food. Finally.",
       "loudness": 0.6
     },
     {
-      "at": "2026-12-18T23:15:42.430Z",
+      "at": "2026-12-19T01:16:42.430Z",
       "text": "It is quiet. I wish someone would visit.",
-      "loudness": 0.7
-    },
-    {
-      "at": "2026-12-18T23:00:42.430Z",
-      "text": "It is quiet. I wish someone would visit.",
-      "loudness": 0.7
-    },
-    {
-      "at": "2026-12-18T22:49:42.430Z",
-      "text": "It is quiet. I wish someone would visit.",
-      "loudness": 0.7
-    },
-    {
-      "at": "2026-12-18T22:35:42.430Z",
-      "text": "It is quiet. I wish someone would visit.",
-      "loudness": 0.7
-    },
-    {
-      "at": "2026-12-18T22:26:12.430Z",
-      "text": "Gotcha!",
       "loudness": 0.7
     }
   ],
@@ -126,5 +126,5 @@
   ],
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-18T23:44:07.375Z"
+  "updatedAt": "2026-12-19T02:42:24.478Z"
 }
