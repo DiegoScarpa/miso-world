@@ -1,6 +1,71 @@
 {
   "items": [
     {
+      "at": "2026-12-20T19:10:12.430Z",
+      "kind": "move",
+      "text": "Miso pounced on the yarn ball and batted it around."
+    },
+    {
+      "at": "2026-12-20T18:20:12.430Z",
+      "kind": "move",
+      "text": "Miso settled into a loaf on the rug."
+    },
+    {
+      "at": "2026-12-20T18:14:42.430Z",
+      "kind": "move",
+      "text": "Miso pounced on the yarn ball and batted it around."
+    },
+    {
+      "at": "2026-12-20T18:08:42.430Z",
+      "kind": "move",
+      "text": "Miso settled into a loaf on the rug."
+    },
+    {
+      "at": "2026-12-20T17:48:12.430Z",
+      "kind": "move",
+      "text": "Miso settled into a loaf in the blue bed."
+    },
+    {
+      "at": "2026-12-20T17:39:42.430Z",
+      "kind": "move",
+      "text": "Miso settled into a loaf on the rug."
+    },
+    {
+      "at": "2026-12-20T17:39:42.430Z",
+      "kind": "move",
+      "text": "Miso finished eating, very satisfied."
+    },
+    {
+      "at": "2026-12-20T17:37:42.430Z",
+      "kind": "move",
+      "text": "Miso trotted over to the bowl and started eating."
+    },
+    {
+      "at": "2026-12-20T16:49:12.430Z",
+      "kind": "moment",
+      "text": "A bird landed outside the window. Miso chattered at it."
+    },
+    {
+      "at": "2026-12-20T16:46:12.430Z",
+      "kind": "move",
+      "text": "Miso hopped up to the window to watch outside."
+    },
+    {
+      "at": "2026-12-20T16:46:12.430Z",
+      "kind": "move",
+      "text": "Miso woke up and did a big stretch."
+    },
+    {
+      "at": "2026-12-20T16:25:42.430Z",
+      "kind": "move",
+      "text": "Miso curled up in the blue bed for a nap."
+    },
+    {
+      "at": "2026-12-20T16:16:12.430Z",
+      "kind": "move",
+      "text": "Miso pounced on the yarn ball and batted it around."
+    },
+    {
       "at": "2026-12-20T15:34:12.430Z",
       "kind": "move",
       "text": "Miso finished eating, very satisfied."
@@ -184,74 +249,9 @@
       "at": "2026-12-20T07:57:42.430Z",
       "kind": "move",
       "text": "Miso pounced on the yarn ball and batted it around."
-    },
-    {
-      "at": "2026-12-20T07:57:42.430Z",
-      "kind": "moment",
-      "text": "Miso fished the ball out from under the couch!"
-    },
-    {
-      "at": "2026-12-20T07:52:42.430Z",
-      "kind": "move",
-      "text": "Miso went looking for the lost ball under the couch."
-    },
-    {
-      "at": "2026-12-20T07:40:42.430Z",
-      "kind": "move",
-      "text": "Miso settled into a loaf on the rug."
-    },
-    {
-      "at": "2026-12-20T07:40:42.430Z",
-      "kind": "move",
-      "text": "Miso woke up and did a big stretch."
-    },
-    {
-      "at": "2026-12-20T07:00:12.430Z",
-      "kind": "world",
-      "text": "A new day began. Snow is falling outside."
-    },
-    {
-      "at": "2026-12-20T06:39:12.430Z",
-      "kind": "move",
-      "text": "Miso curled up in the blue bed for a nap."
-    },
-    {
-      "at": "2026-12-20T06:39:12.430Z",
-      "kind": "move",
-      "text": "Miso finished eating, very satisfied."
-    },
-    {
-      "at": "2026-12-20T06:37:12.430Z",
-      "kind": "move",
-      "text": "Miso trotted over to the bowl and started eating."
-    },
-    {
-      "at": "2026-12-20T06:20:12.430Z",
-      "kind": "move",
-      "text": "Miso settled into a loaf on the rug."
-    },
-    {
-      "at": "2026-12-20T06:20:12.430Z",
-      "kind": "move",
-      "text": "Miso woke up and did a big stretch."
-    },
-    {
-      "at": "2026-12-20T04:37:42.430Z",
-      "kind": "move",
-      "text": "Miso curled up in the blue bed for a nap."
-    },
-    {
-      "at": "2026-12-20T04:37:42.430Z",
-      "kind": "move",
-      "text": "Miso finished eating, very satisfied."
-    },
-    {
-      "at": "2026-12-20T04:34:42.430Z",
-      "kind": "move",
-      "text": "Miso trotted over to the bowl and started eating."
     }
   ],
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-20T15:44:47.740Z"
+  "updatedAt": "2026-12-20T19:36:44.576Z"
 }
