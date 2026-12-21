@@ -2,27 +2,27 @@
   "name": "Miso",
   "species": "house cat",
   "mood": "lonely",
-  "energy": 82,
-  "doing": "loafing",
+  "energy": 93,
+  "doing": "looking for the lost ball",
   "where": "on the rug",
-  "since": "2026-12-20T22:44:12.430Z",
-  "lastThought": "It is quiet. I wish someone would visit.",
+  "since": "2026-12-21T01:34:12.430Z",
+  "lastThought": "I remember it rolled under the couch.",
   "needs": {
-    "hunger": 13,
-    "energy": 82,
-    "fun": 75,
-    "affection": 18
+    "hunger": 26,
+    "energy": 93,
+    "fun": 56,
+    "affection": 20
   },
-  "bowl": 85,
+  "bowl": 70,
   "weather": "snow",
   "world": {
-    "time": "15:45",
-    "partOfDay": "afternoon",
+    "time": "18:34",
+    "partOfDay": "evening",
     "weekday": "Sunday",
     "timezone": "America/Denver",
     "ageDays": 8
   },
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-20T22:45:59.723Z"
+  "updatedAt": "2026-12-21T01:34:58.127Z"
 }

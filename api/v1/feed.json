@@ -1,6 +1,71 @@
 {
   "items": [
     {
+      "at": "2026-12-21T01:34:12.430Z",
+      "kind": "move",
+      "text": "Miso went looking for the lost ball on the rug."
+    },
+    {
+      "at": "2026-12-21T00:48:42.430Z",
+      "kind": "move",
+      "text": "Miso woke up and did a big stretch."
+    },
+    {
+      "at": "2026-12-21T00:26:12.430Z",
+      "kind": "move",
+      "text": "Miso curled up in the blue bed for a nap."
+    },
+    {
+      "at": "2026-12-21T00:21:42.430Z",
+      "kind": "moment",
+      "text": "The ball rolled under the couch. Miso stared at the gap."
+    },
+    {
+      "at": "2026-12-21T00:21:42.430Z",
+      "kind": "move",
+      "text": "Miso pounced on the yarn ball and batted it around."
+    },
+    {
+      "at": "2026-12-21T00:21:42.430Z",
+      "kind": "move",
+      "text": "Miso finished eating, very satisfied."
+    },
+    {
+      "at": "2026-12-21T00:19:12.430Z",
+      "kind": "move",
+      "text": "Miso trotted over to the bowl and started eating."
+    },
+    {
+      "at": "2026-12-21T00:06:42.430Z",
+      "kind": "move",
+      "text": "Miso pounced on the yarn ball and batted it around."
+    },
+    {
+      "at": "2026-12-21T00:06:42.430Z",
+      "kind": "moment",
+      "text": "Miso fished the ball out from under the couch!"
+    },
+    {
+      "at": "2026-12-21T00:04:12.430Z",
+      "kind": "move",
+      "text": "Miso went looking for the lost ball under the couch."
+    },
+    {
+      "at": "2026-12-20T23:58:42.430Z",
+      "kind": "move",
+      "text": "Miso went looking for the lost ball on the rug."
+    },
+    {
+      "at": "2026-12-20T23:53:12.430Z",
+      "kind": "move",
+      "text": "Miso went looking for the lost ball at the scratching post."
+    },
+    {
+      "at": "2026-12-20T23:34:42.430Z",
+      "kind": "move",
+      "text": "Miso went looking for the lost ball at the scratching post."
+    },
+    {
       "at": "2026-12-20T22:24:12.430Z",
       "kind": "moment",
       "text": "The ball rolled under the couch. Miso stared at the gap."
@@ -184,74 +249,9 @@
       "at": "2026-12-20T13:44:12.430Z",
       "kind": "move",
       "text": "Miso finished eating, very satisfied."
-    },
-    {
-      "at": "2026-12-20T13:41:42.430Z",
-      "kind": "move",
-      "text": "Miso trotted over to the bowl and started eating."
-    },
-    {
-      "at": "2026-12-20T13:32:42.430Z",
-      "kind": "move",
-      "text": "Miso pounced on the yarn ball and batted it around."
-    },
-    {
-      "at": "2026-12-20T13:26:42.430Z",
-      "kind": "move",
-      "text": "Miso pounced on the yarn ball and batted it around."
-    },
-    {
-      "at": "2026-12-20T13:26:42.430Z",
-      "kind": "moment",
-      "text": "Miso fished the ball out from under the couch!"
-    },
-    {
-      "at": "2026-12-20T13:21:12.430Z",
-      "kind": "move",
-      "text": "Miso went looking for the lost ball in the blue bed."
-    },
-    {
-      "at": "2026-12-20T13:15:12.430Z",
-      "kind": "move",
-      "text": "Miso went looking for the lost ball on the rug."
-    },
-    {
-      "at": "2026-12-20T13:10:42.430Z",
-      "kind": "move",
-      "text": "Miso went looking for the lost ball on the rug."
-    },
-    {
-      "at": "2026-12-20T13:10:42.430Z",
-      "kind": "move",
-      "text": "Miso woke up and did a big stretch."
-    },
-    {
-      "at": "2026-12-20T12:50:12.430Z",
-      "kind": "move",
-      "text": "Miso curled up in the blue bed for a nap."
-    },
-    {
-      "at": "2026-12-20T12:46:12.430Z",
-      "kind": "move",
-      "text": "Miso went looking for the lost ball under the couch."
-    },
-    {
-      "at": "2026-12-20T12:40:12.430Z",
-      "kind": "move",
-      "text": "Miso went looking for the lost ball in the blue bed."
-    },
-    {
-      "at": "2026-12-20T12:36:12.430Z",
-      "kind": "move",
-      "text": "Miso went looking for the lost ball on the rug."
-    },
-    {
-      "at": "2026-12-20T12:28:42.430Z",
-      "kind": "move",
-      "text": "Miso went looking for the lost ball at the scratching post."
     }
   ],
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-20T22:45:59.723Z"
+  "updatedAt": "2026-12-21T01:34:58.127Z"
 }
