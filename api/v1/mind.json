@@ -1,78 +1,84 @@
 {
   "loudestThoughts": [
     {
-      "at": "2026-12-21T17:07:12.430Z",
-      "text": "BIRD. Bird bird bird.",
-      "loudness": 0.9
+      "at": "2026-12-21T22:44:12.430Z",
+      "text": "Noooo. It went under the couch.",
+      "loudness": 0.85
     },
     {
-      "at": "2026-12-21T17:00:12.430Z",
-      "text": "BIRD. Bird bird bird.",
-      "loudness": 0.9
+      "at": "2026-12-21T23:16:42.430Z",
+      "text": "It is quiet. I wish someone would visit.",
+      "loudness": 0.7
     },
     {
-      "at": "2026-12-21T16:36:12.430Z",
-      "text": "BIRD. Bird bird bird.",
-      "loudness": 0.9
+      "at": "2026-12-21T22:54:12.430Z",
+      "text": "It is quiet. I wish someone would visit.",
+      "loudness": 0.7
     },
     {
-      "at": "2026-12-21T16:24:12.430Z",
-      "text": "BIRD. Bird bird bird.",
-      "loudness": 0.9
+      "at": "2026-12-21T22:44:12.430Z",
+      "text": "The ball fears me.",
+      "loudness": 0.7
     },
     {
-      "at": "2026-12-21T16:22:12.430Z",
-      "text": "BIRD. Bird bird bird.",
-      "loudness": 0.9
+      "at": "2026-12-21T22:23:12.430Z",
+      "text": "It is quiet. I wish someone would visit.",
+      "loudness": 0.7
     }
   ],
   "recentThoughts": [
     {
-      "at": "2026-12-21T17:07:12.430Z",
+      "at": "2026-12-21T23:16:42.430Z",
       "text": "It is quiet. I wish someone would visit.",
       "loudness": 0.7
     },
     {
-      "at": "2026-12-21T17:07:12.430Z",
-      "text": "BIRD. Bird bird bird.",
-      "loudness": 0.9
-    },
-    {
-      "at": "2026-12-21T17:00:12.430Z",
-      "text": "BIRD. Bird bird bird.",
-      "loudness": 0.9
-    },
-    {
-      "at": "2026-12-21T16:57:42.430Z",
-      "text": "Something might move out there. I will wait.",
-      "loudness": 0.45
-    },
-    {
-      "at": "2026-12-21T16:39:42.430Z",
+      "at": "2026-12-21T22:54:12.430Z",
       "text": "It is quiet. I wish someone would visit.",
       "loudness": 0.7
     },
     {
-      "at": "2026-12-21T16:36:12.430Z",
-      "text": "BIRD. Bird bird bird.",
-      "loudness": 0.9
+      "at": "2026-12-21T22:44:12.430Z",
+      "text": "Noooo. It went under the couch.",
+      "loudness": 0.85
     },
     {
-      "at": "2026-12-21T16:24:12.430Z",
-      "text": "BIRD. Bird bird bird.",
-      "loudness": 0.9
+      "at": "2026-12-21T22:44:12.430Z",
+      "text": "The ball fears me.",
+      "loudness": 0.7
     },
     {
-      "at": "2026-12-21T16:22:12.430Z",
-      "text": "BIRD. Bird bird bird.",
-      "loudness": 0.9
+      "at": "2026-12-21T22:23:12.430Z",
+      "text": "It is quiet. I wish someone would visit.",
+      "loudness": 0.7
+    },
+    {
+      "at": "2026-12-21T22:02:42.430Z",
+      "text": "Warm. So warm.",
+      "loudness": 0.4
+    },
+    {
+      "at": "2026-12-21T21:55:42.430Z",
+      "text": "The ball fears me.",
+      "loudness": 0.7
+    },
+    {
+      "at": "2026-12-21T21:38:42.430Z",
+      "text": "It is quiet. I wish someone would visit.",
+      "loudness": 0.7
     }
   ],
   "promises": [
     {
-      "at": "2026-12-21T14:28:42.430Z",
+      "at": "2026-12-21T22:44:12.430Z",
       "text": "I will get my ball back from under the couch.",
       "kept": false
+    },
+    {
+      "at": "2026-12-21T14:28:42.430Z",
+      "text": "I will get my ball back from under the couch.",
+      "kept": true,
+      "keptAt": "2026-12-21T18:47:12.430Z"
     },
     {
       "at": "2026-12-21T00:21:42.430Z",
@@ -109,12 +115,6 @@
       "text": "I will get my ball back from under the couch.",
       "kept": true,
       "keptAt": "2026-12-19T08:41:42.430Z"
-    },
-    {
-      "at": "2026-12-18T18:55:42.430Z",
-      "text": "I will get my ball back from under the couch.",
-      "kept": true,
-      "keptAt": "2026-12-18T21:20:42.430Z"
     }
   ],
   "values": [
@@ -125,5 +125,5 @@
   ],
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-21T17:16:19.934Z"
+  "updatedAt": "2026-12-21T23:36:45.163Z"
 }
