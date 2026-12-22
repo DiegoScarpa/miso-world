@@ -1,74 +1,79 @@
 {
   "loudestThoughts": [
     {
-      "at": "2026-12-22T02:44:42.430Z",
-      "text": "GOT IT. Nobody touch my ball.",
-      "loudness": 1
-    },
-    {
-      "at": "2026-12-22T01:10:12.430Z",
-      "text": "GOT IT. Nobody touch my ball.",
-      "loudness": 1
-    },
-    {
-      "at": "2026-12-22T01:10:12.430Z",
+      "at": "2026-12-22T09:13:12.430Z",
       "text": "Noooo. It went under the couch.",
       "loudness": 0.85
     },
     {
-      "at": "2026-12-22T04:03:42.430Z",
+      "at": "2026-12-22T11:04:42.430Z",
       "text": "It is quiet. I wish someone would visit.",
       "loudness": 0.7
     },
     {
-      "at": "2026-12-22T03:51:42.430Z",
+      "at": "2026-12-22T10:22:12.430Z",
+      "text": "It is quiet. I wish someone would visit.",
+      "loudness": 0.7
+    },
+    {
+      "at": "2026-12-22T09:13:12.430Z",
+      "text": "Gotcha!",
+      "loudness": 0.7
+    },
+    {
+      "at": "2026-12-22T08:49:42.430Z",
       "text": "It is quiet. I wish someone would visit.",
       "loudness": 0.7
     }
   ],
   "recentThoughts": [
     {
-      "at": "2026-12-22T04:03:42.430Z",
+      "at": "2026-12-22T11:04:42.430Z",
       "text": "It is quiet. I wish someone would visit.",
       "loudness": 0.7
     },
     {
-      "at": "2026-12-22T04:01:12.430Z",
+      "at": "2026-12-22T11:02:12.430Z",
       "text": "I was wasting away.",
       "loudness": 0.6
     },
     {
-      "at": "2026-12-22T03:51:42.430Z",
+      "at": "2026-12-22T10:41:42.430Z",
+      "text": "Eyes... closing...",
+      "loudness": 0.4
+    },
+    {
+      "at": "2026-12-22T10:22:12.430Z",
       "text": "It is quiet. I wish someone would visit.",
       "loudness": 0.7
     },
     {
-      "at": "2026-12-22T03:31:12.430Z",
-      "text": "It is quiet. I wish someone would visit.",
-      "loudness": 0.7
-    },
-    {
-      "at": "2026-12-22T03:21:42.430Z",
-      "text": "Again! Again!",
-      "loudness": 0.7
-    },
-    {
-      "at": "2026-12-22T02:54:42.430Z",
+      "at": "2026-12-22T09:20:42.430Z",
       "text": "Five more minutes. Or five hours.",
       "loudness": 0.4
     },
     {
-      "at": "2026-12-22T02:44:42.430Z",
-      "text": "Again! Again!",
+      "at": "2026-12-22T09:13:12.430Z",
+      "text": "Noooo. It went under the couch.",
+      "loudness": 0.85
+    },
+    {
+      "at": "2026-12-22T09:13:12.430Z",
+      "text": "Gotcha!",
       "loudness": 0.7
     },
     {
-      "at": "2026-12-22T02:44:42.430Z",
-      "text": "GOT IT. Nobody touch my ball.",
-      "loudness": 1
+      "at": "2026-12-22T08:49:42.430Z",
+      "text": "It is quiet. I wish someone would visit.",
+      "loudness": 0.7
     }
   ],
   "promises": [
+    {
+      "at": "2026-12-22T09:13:12.430Z",
+      "text": "I will get my ball back from under the couch.",
+      "kept": false
+    },
     {
       "at": "2026-12-22T01:10:12.430Z",
       "text": "I will get my ball back from under the couch.",
@@ -110,12 +115,6 @@
       "text": "I will get my ball back from under the couch.",
       "kept": true,
       "keptAt": "2026-12-20T13:26:42.430Z"
-    },
-    {
-      "at": "2026-12-20T02:50:42.430Z",
-      "text": "I will get my ball back from under the couch.",
-      "kept": true,
-      "keptAt": "2026-12-20T07:57:42.430Z"
     }
   ],
   "values": [
@@ -126,5 +125,5 @@
   ],
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-22T04:09:17.691Z"
+  "updatedAt": "2026-12-22T11:27:39.015Z"
 }
