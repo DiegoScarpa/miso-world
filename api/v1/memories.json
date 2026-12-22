@@ -19,6 +19,18 @@
   ],
   "shortTerm": [
     {
+      "at": "2026-12-22T02:44:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-22T01:10:12.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-22T01:10:12.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
       "at": "2026-12-21T22:44:12.430Z",
       "text": "The ball rolled under the couch."
     },
@@ -53,21 +65,21 @@
     {
       "at": "2026-12-21T01:39:42.430Z",
       "text": "Got the ball back from under the couch."
-    },
-    {
-      "at": "2026-12-21T00:21:42.430Z",
-      "text": "The ball rolled under the couch."
-    },
-    {
-      "at": "2026-12-21T00:06:42.430Z",
-      "text": "Got the ball back from under the couch."
-    },
-    {
-      "at": "2026-12-20T22:24:12.430Z",
-      "text": "The ball rolled under the couch."
     }
   ],
   "longTerm": [
+    {
+      "at": "2026-12-22T02:44:42.430Z",
+      "text": "Got the ball back from under the couch."
+    },
+    {
+      "at": "2026-12-22T01:10:12.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
+      "at": "2026-12-22T01:10:12.430Z",
+      "text": "Got the ball back from under the couch."
+    },
     {
       "at": "2026-12-21T22:44:12.430Z",
       "text": "The ball rolled under the couch."
@@ -215,29 +227,17 @@
     {
       "at": "2026-12-14T23:47:12.430Z",
       "text": "The ball rolled under the couch."
-    },
-    {
-      "at": "2026-12-14T23:38:12.430Z",
-      "text": "Got the ball back from under the couch."
-    },
-    {
-      "at": "2026-12-14T20:47:12.430Z",
-      "text": "The ball rolled under the couch."
-    },
-    {
-      "at": "2026-12-14T18:42:42.430Z",
-      "text": "Got the ball back from under the couch."
     }
   ],
   "counts": {
-    "meals": 110,
-    "naps": 128,
+    "meals": 113,
+    "naps": 129,
     "birds": 9,
-    "plays": 137,
+    "plays": 140,
     "emptyBowl": 0,
-    "fills": 29
+    "fills": 30
   },
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-21T23:36:45.163Z"
+  "updatedAt": "2026-12-22T04:09:17.691Z"
 }
