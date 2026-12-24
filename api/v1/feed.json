@@ -1,6 +1,71 @@
 {
   "items": [
     {
+      "at": "2026-12-24T00:42:12.430Z",
+      "kind": "move",
+      "text": "Miso woke up and did a big stretch."
+    },
+    {
+      "at": "2026-12-24T00:19:12.430Z",
+      "kind": "move",
+      "text": "Miso curled up in the blue bed for a nap."
+    },
+    {
+      "at": "2026-12-24T00:19:12.430Z",
+      "kind": "move",
+      "text": "Miso finished eating, very satisfied."
+    },
+    {
+      "at": "2026-12-24T00:17:12.430Z",
+      "kind": "move",
+      "text": "Miso trotted over to the bowl and started eating."
+    },
+    {
+      "at": "2026-12-24T00:09:12.430Z",
+      "kind": "move",
+      "text": "Miso pounced on the yarn ball and batted it around."
+    },
+    {
+      "at": "2026-12-23T23:53:12.430Z",
+      "kind": "move",
+      "text": "Miso settled into a loaf in the blue bed."
+    },
+    {
+      "at": "2026-12-23T23:31:12.430Z",
+      "kind": "move",
+      "text": "Miso settled into a loaf on the rug."
+    },
+    {
+      "at": "2026-12-23T23:10:42.430Z",
+      "kind": "move",
+      "text": "Miso pounced on the yarn ball and batted it around."
+    },
+    {
+      "at": "2026-12-23T22:50:12.430Z",
+      "kind": "move",
+      "text": "Miso settled into a loaf in the blue bed."
+    },
+    {
+      "at": "2026-12-23T22:28:12.430Z",
+      "kind": "move",
+      "text": "Miso settled into a loaf in the sunbeam."
+    },
+    {
+      "at": "2026-12-23T22:20:12.430Z",
+      "kind": "move",
+      "text": "Miso finished eating, very satisfied."
+    },
+    {
+      "at": "2026-12-23T22:17:42.430Z",
+      "kind": "move",
+      "text": "Miso trotted over to the bowl and started eating."
+    },
+    {
+      "at": "2026-12-23T22:09:12.430Z",
+      "kind": "move",
+      "text": "Miso pounced on the yarn ball and batted it around."
+    },
+    {
       "at": "2026-12-23T21:24:42.430Z",
       "kind": "move",
       "text": "Miso settled into a loaf in the sunbeam."
@@ -184,74 +249,9 @@
       "at": "2026-12-23T12:55:12.430Z",
       "kind": "move",
       "text": "Miso finished eating, very satisfied."
-    },
-    {
-      "at": "2026-12-23T12:52:42.430Z",
-      "kind": "move",
-      "text": "Miso trotted over to the bowl and started eating."
-    },
-    {
-      "at": "2026-12-23T12:48:12.430Z",
-      "kind": "move",
-      "text": "Miso went looking for the lost ball on the rug."
-    },
-    {
-      "at": "2026-12-23T12:41:42.430Z",
-      "kind": "move",
-      "text": "Miso went looking for the lost ball in the blue bed."
-    },
-    {
-      "at": "2026-12-23T12:37:42.430Z",
-      "kind": "move",
-      "text": "Miso went looking for the lost ball under the couch."
-    },
-    {
-      "at": "2026-12-23T12:37:42.430Z",
-      "kind": "move",
-      "text": "Miso woke up and did a big stretch."
-    },
-    {
-      "at": "2026-12-23T12:17:12.430Z",
-      "kind": "move",
-      "text": "Miso curled up in the blue bed for a nap."
-    },
-    {
-      "at": "2026-12-23T11:44:42.430Z",
-      "kind": "move",
-      "text": "Miso settled into a loaf on the rug."
-    },
-    {
-      "at": "2026-12-23T11:44:42.430Z",
-      "kind": "move",
-      "text": "Miso woke up and did a big stretch."
-    },
-    {
-      "at": "2026-12-23T11:24:12.430Z",
-      "kind": "move",
-      "text": "Miso curled up in the blue bed for a nap."
-    },
-    {
-      "at": "2026-12-23T11:20:12.430Z",
-      "kind": "move",
-      "text": "Miso went looking for the lost ball under the couch."
-    },
-    {
-      "at": "2026-12-23T11:20:12.430Z",
-      "kind": "move",
-      "text": "Miso woke up and did a big stretch."
-    },
-    {
-      "at": "2026-12-23T10:39:12.430Z",
-      "kind": "move",
-      "text": "Miso curled up in the blue bed for a nap."
-    },
-    {
-      "at": "2026-12-23T10:39:12.430Z",
-      "kind": "move",
-      "text": "Miso finished eating, very satisfied."
     }
   ],
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-23T21:42:36.988Z"
+  "updatedAt": "2026-12-24T01:57:18.019Z"
 }
