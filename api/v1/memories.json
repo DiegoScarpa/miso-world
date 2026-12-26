@@ -230,14 +230,14 @@
     }
   ],
   "counts": {
-    "meals": 152,
-    "naps": 184,
+    "meals": 153,
+    "naps": 185,
     "birds": 14,
-    "plays": 192,
+    "plays": 194,
     "emptyBowl": 0,
     "fills": 41
   },
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-25T20:24:49.919Z"
+  "updatedAt": "2026-12-26T00:20:15.965Z"
 }
