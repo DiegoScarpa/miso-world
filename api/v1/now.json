@@ -1,28 +1,28 @@
 {
   "name": "Miso",
   "species": "house cat",
-  "mood": "sleepy and content",
-  "energy": 63,
-  "doing": "napping",
+  "mood": "lonely",
+  "energy": 99,
+  "doing": "loafing",
   "where": "in the blue bed",
-  "since": "2026-12-26T18:15:42.430Z",
-  "lastThought": "Eyes... closing...",
+  "since": "2026-12-26T21:57:42.430Z",
+  "lastThought": "It is quiet. I wish someone would visit.",
   "needs": {
-    "hunger": 47,
-    "energy": 63,
-    "fun": 77,
-    "affection": 13
+    "hunger": 32,
+    "energy": 99,
+    "fun": 72,
+    "affection": 16
   },
-  "bowl": 76,
+  "bowl": 88,
   "weather": "cloudy",
   "world": {
-    "time": "11:19",
-    "partOfDay": "morning",
+    "time": "15:02",
+    "partOfDay": "afternoon",
     "weekday": "Saturday",
     "timezone": "America/Denver",
     "ageDays": 14
   },
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-26T18:19:08.130Z"
+  "updatedAt": "2026-12-26T22:02:07.351Z"
 }
