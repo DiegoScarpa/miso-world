@@ -1,6 +1,71 @@
 {
   "items": [
     {
+      "at": "2026-12-27T22:50:12.430Z",
+      "kind": "move",
+      "text": "Miso settled into a loaf on the rug."
+    },
+    {
+      "at": "2026-12-27T22:17:42.430Z",
+      "kind": "move",
+      "text": "Miso settled into a loaf in the blue bed."
+    },
+    {
+      "at": "2026-12-27T21:50:42.430Z",
+      "kind": "move",
+      "text": "Miso settled into a loaf on the rug."
+    },
+    {
+      "at": "2026-12-27T21:31:12.430Z",
+      "kind": "move",
+      "text": "Miso finished eating, very satisfied."
+    },
+    {
+      "at": "2026-12-27T21:29:12.430Z",
+      "kind": "move",
+      "text": "Miso trotted over to the bowl and started eating."
+    },
+    {
+      "at": "2026-12-27T21:11:12.430Z",
+      "kind": "moment",
+      "text": "The ball rolled under the couch. Miso stared at the gap."
+    },
+    {
+      "at": "2026-12-27T21:11:12.430Z",
+      "kind": "move",
+      "text": "Miso pounced on the yarn ball and batted it around."
+    },
+    {
+      "at": "2026-12-27T20:43:42.430Z",
+      "kind": "move",
+      "text": "Miso woke up and did a big stretch."
+    },
+    {
+      "at": "2026-12-27T20:23:12.430Z",
+      "kind": "move",
+      "text": "Miso curled up in the blue bed for a nap."
+    },
+    {
+      "at": "2026-12-27T20:00:12.430Z",
+      "kind": "world",
+      "text": "The bowl got filled. Miso's ears shot up."
+    },
+    {
+      "at": "2026-12-27T19:45:12.430Z",
+      "kind": "move",
+      "text": "Miso finished eating, very satisfied."
+    },
+    {
+      "at": "2026-12-27T19:42:42.430Z",
+      "kind": "move",
+      "text": "Miso trotted over to the bowl and started eating."
+    },
+    {
+      "at": "2026-12-27T19:26:12.430Z",
+      "kind": "move",
+      "text": "Miso pounced on the yarn ball and batted it around."
+    },
+    {
       "at": "2026-12-27T18:24:42.430Z",
       "kind": "move",
       "text": "Miso settled into a loaf on the rug."
@@ -184,74 +249,9 @@
       "at": "2026-12-27T09:11:42.430Z",
       "kind": "move",
       "text": "Miso curled up in the blue bed for a nap."
-    },
-    {
-      "at": "2026-12-27T09:11:42.430Z",
-      "kind": "move",
-      "text": "Miso finished eating, very satisfied."
-    },
-    {
-      "at": "2026-12-27T09:09:12.430Z",
-      "kind": "move",
-      "text": "Miso trotted over to the bowl and started eating."
-    },
-    {
-      "at": "2026-12-27T09:09:12.430Z",
-      "kind": "move",
-      "text": "Miso woke up and did a big stretch."
-    },
-    {
-      "at": "2026-12-27T08:28:12.430Z",
-      "kind": "move",
-      "text": "Miso curled up in the blue bed for a nap."
-    },
-    {
-      "at": "2026-12-27T08:12:12.430Z",
-      "kind": "move",
-      "text": "Miso settled into a loaf on the rug."
-    },
-    {
-      "at": "2026-12-27T08:12:12.430Z",
-      "kind": "move",
-      "text": "Miso woke up and did a big stretch."
-    },
-    {
-      "at": "2026-12-27T07:31:12.430Z",
-      "kind": "move",
-      "text": "Miso curled up in the blue bed for a nap."
-    },
-    {
-      "at": "2026-12-27T07:25:12.430Z",
-      "kind": "move",
-      "text": "Miso pounced on the yarn ball and batted it around."
-    },
-    {
-      "at": "2026-12-27T07:05:42.430Z",
-      "kind": "move",
-      "text": "Miso woke up and did a big stretch."
-    },
-    {
-      "at": "2026-12-27T07:00:12.430Z",
-      "kind": "world",
-      "text": "A new day began. It is cloudy outside."
-    },
-    {
-      "at": "2026-12-27T06:45:12.430Z",
-      "kind": "move",
-      "text": "Miso curled up in the blue bed for a nap."
-    },
-    {
-      "at": "2026-12-27T06:45:12.430Z",
-      "kind": "move",
-      "text": "Miso finished eating, very satisfied."
-    },
-    {
-      "at": "2026-12-27T06:43:12.430Z",
-      "kind": "move",
-      "text": "Miso trotted over to the bowl and started eating."
     }
   ],
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-27T19:11:37.113Z"
+  "updatedAt": "2026-12-27T22:53:21.076Z"
 }
