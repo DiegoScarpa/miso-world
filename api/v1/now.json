@@ -5,24 +5,24 @@
   "energy": 100,
   "doing": "napping",
   "where": "in the blue bed",
-  "since": "2026-12-30T05:56:42.430Z",
-  "lastThought": "Five more minutes. Or five hours.",
+  "since": "2026-12-30T13:59:42.430Z",
+  "lastThought": "My bed. My rules.",
   "needs": {
-    "hunger": 1,
+    "hunger": 23,
     "energy": 100,
-    "fun": 79,
-    "affection": 14
+    "fun": 40,
+    "affection": 5
   },
-  "bowl": 73,
-  "weather": "clear",
+  "bowl": 100,
+  "weather": "snow",
   "world": {
-    "time": "23:00",
-    "partOfDay": "night",
-    "weekday": "Tuesday",
+    "time": "07:05",
+    "partOfDay": "early morning",
+    "weekday": "Wednesday",
     "timezone": "America/Denver",
-    "ageDays": 17
+    "ageDays": 18
   },
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2026-12-30T06:00:30.687Z"
+  "updatedAt": "2026-12-30T14:05:10.369Z"
 }
