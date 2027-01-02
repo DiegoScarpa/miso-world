@@ -19,6 +19,10 @@
   ],
   "shortTerm": [
     {
+      "at": "2027-01-02T02:58:42.430Z",
+      "text": "The ball rolled under the couch."
+    },
+    {
       "at": "2027-01-01T22:44:42.430Z",
       "text": "Got the ball back from under the couch."
     },
@@ -61,13 +65,13 @@
     {
       "at": "2026-12-31T03:10:42.430Z",
       "text": "Got the ball back from under the couch."
-    },
-    {
-      "at": "2026-12-31T01:01:12.430Z",
-      "text": "The ball rolled under the couch."
     }
   ],
   "longTerm": [
+    {
+      "at": "2027-01-02T02:58:42.430Z",
+      "text": "The ball rolled under the couch."
+    },
     {
       "at": "2027-01-01T22:44:42.430Z",
       "text": "Got the ball back from under the couch."
@@ -223,21 +227,17 @@
     {
       "at": "2026-12-25T16:09:42.430Z",
       "text": "Got the ball back from under the couch."
-    },
-    {
-      "at": "2026-12-25T13:17:42.430Z",
-      "text": "The ball rolled under the couch."
     }
   ],
   "counts": {
-    "meals": 231,
-    "naps": 289,
+    "meals": 233,
+    "naps": 291,
     "birds": 15,
-    "plays": 302,
+    "plays": 305,
     "emptyBowl": 0,
-    "fills": 62
+    "fills": 63
   },
   "source": "miso-world",
   "credit": "Miso, from miso-world",
-  "updatedAt": "2027-01-01T23:41:52.783Z"
+  "updatedAt": "2027-01-02T03:42:36.978Z"
 }
